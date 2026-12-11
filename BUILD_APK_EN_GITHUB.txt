@@ -1,0 +1,11 @@
+COMPILAR APK SIN ANDROID STUDIO (GitHub Actions)
+
+1. Crea un repositorio nuevo en GitHub.
+2. Sube TODO el contenido de esta carpeta al repositorio (incluida la carpeta .github).
+3. Abre la pestaña Actions.
+4. Selecciona "Build HONOR POWER CONTROL APK" y pulsa "Run workflow".
+5. Cuando termine, abre la ejecución y descarga el artefacto "HONOR-POWER-CONTROL-APK".
+6. Dentro del ZIP estará app-debug.apk. Instálalo en el teléfono.
+
+El APK debug no está publicado ni firmado para Play Store. Android puede pedir autorización para instalar desde esa fuente.
+El módulo KernelSU debe instalarse y activarse por separado antes de usar los botones de perfiles.
